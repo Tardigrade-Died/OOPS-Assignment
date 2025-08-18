@@ -72,7 +72,7 @@ class Library
 
     public void ReturnBook(int userid, int bookid)
     {
-        // 1. Find the user
+        
         var user = userlists.FirstOrDefault(u => u.UserId == userid);
         if (user == null)
         {
@@ -80,7 +80,7 @@ class Library
             return;
         }
 
-        // 2. Find the book
+    
         var book = booklists.FirstOrDefault(b => b.BookId == bookid);
         if (book == null)
         {
@@ -104,18 +104,18 @@ class Library
     }
 
     public void ListAvailableBooks()
-{
-    var availableBooks = booklists.Where(b => b.IsAvailable);
-    if (!availableBooks.Any())
     {
-        Console.WriteLine("No available books found.");
-        return;
+        var availableBooks = booklists.Where(b => b.IsAvailable);
+        if (!availableBooks.Any())
+        {
+            Console.WriteLine("No available books found.");
+            return;
+        }
+        foreach (var book in availableBooks)
+        {
+            Console.WriteLine($"Book Id - {book.BookId} : Book Title - {book.Title} : Author - {book.Author}");
+        }
     }
-    foreach (var book in availableBooks)
-    {
-        Console.WriteLine($"Book Id - {book.BookId} : Book Title - {book.Title} : Author - {book.Author}");
-    }
-}
 
     public void ListBorrowedBooks()
     {
@@ -133,26 +133,26 @@ class Library
     }
 
     public void GetBorrowedBooksByUser(int userId)
-{
-    var user = userlists.FirstOrDefault(x => x.UserId == userId);
-    if (user == null)
     {
-        Console.WriteLine("User not found.");
-        return;
-    }
+        var user = userlists.FirstOrDefault(x => x.UserId == userId);
+        if (user == null)
+        {
+            Console.WriteLine("User not found.");
+            return;
+        }
 
-    if (user.BorrowedBooks.Count == 0)
-    {
-        Console.WriteLine($"{user.UserName} has not borrowed any books.");
-        return;
-    }
+        if (user.BorrowedBooks.Count == 0)
+        {
+            Console.WriteLine($"{user.UserName} has not borrowed any books.");
+            return;
+        }
 
-    Console.WriteLine($"Books borrowed by {user.UserName}:");
-    foreach (var book in user.BorrowedBooks)
-    {
-        Console.WriteLine($"Book Id - {book.BookId} : Title - {book.Title} : Author - {book.Author}");
+        Console.WriteLine($"Books borrowed by {user.UserName}:");
+        foreach (var book in user.BorrowedBooks)
+        {
+            Console.WriteLine($"Book Id - {book.BookId} : Title - {book.Title} : Author - {book.Author}");
+        }
     }
-}
 
     public void GroupBooksByAuthor()
     {
@@ -180,7 +180,7 @@ class Library
     public void PrintTop3UsersByBorrowCount()
     {
         var topUsers = userlists
-            .OrderByDescending(u => u.BorrowedBooks.Count)  
+            .OrderByDescending(u => u.BorrowedBooks.Count)
             .Take(3);
 
         Console.WriteLine("Top 3 Users by Borrow Count:");

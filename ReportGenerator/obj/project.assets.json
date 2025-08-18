@@ -13,11 +13,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\sudarsan.kannan\\Desktop\\ReportGenerator\\ReportGenerator.csproj",
+      "projectUniqueName": "C:\\Users\\sudarsan.kannan\\Desktop\\OOPs_Assignment\\OOPS-Assignment\\ReportGenerator\\ReportGenerator.csproj",
       "projectName": "ReportGenerator",
-      "projectPath": "C:\\Users\\sudarsan.kannan\\Desktop\\ReportGenerator\\ReportGenerator.csproj",
+      "projectPath": "C:\\Users\\sudarsan.kannan\\Desktop\\OOPs_Assignment\\OOPS-Assignment\\ReportGenerator\\ReportGenerator.csproj",
       "packagesPath": "C:\\Users\\sudarsan.kannan\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\sudarsan.kannan\\Desktop\\ReportGenerator\\obj\\",
+      "outputPath": "C:\\Users\\sudarsan.kannan\\Desktop\\OOPs_Assignment\\OOPS-Assignment\\ReportGenerator\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "C:\\Users\\sudarsan.kannan\\AppData\\Roaming\\NuGet\\NuGet.Config"
@@ -64,7 +64,7 @@
             "privateAssets": "all"
           }
         },
-        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.412/PortableRuntimeIdentifierGraph.json"
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.413/PortableRuntimeIdentifierGraph.json"
       }
     }
   }

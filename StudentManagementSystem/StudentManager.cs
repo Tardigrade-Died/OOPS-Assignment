@@ -8,7 +8,7 @@ class StudentManager
     public void AddStudent(Student student)
     {
         students.Add(student);
-        if (students.Count > 5)
+        if (students.Count >= 5)
         {
             StudentLimitReached?.Invoke();
         }

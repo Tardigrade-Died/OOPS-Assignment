@@ -8,7 +8,6 @@ abstract class User
 
      protected List<Book> borrowedBooks = new List<Book>();
 
-    // Add this property here:
     public IReadOnlyList<Book> BorrowedBooks => borrowedBooks.AsReadOnly();
 
     public abstract void BorrowBook(Book book);

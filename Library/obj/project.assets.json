@@ -13,11 +13,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\sudarsan.kannan\\Desktop\\Library\\Library.csproj",
+      "projectUniqueName": "C:\\Users\\sudarsan.kannan\\Desktop\\OOPs_Assignment\\OOPS-Assignment\\Library\\Library.csproj",
       "projectName": "Library",
-      "projectPath": "C:\\Users\\sudarsan.kannan\\Desktop\\Library\\Library.csproj",
+      "projectPath": "C:\\Users\\sudarsan.kannan\\Desktop\\OOPs_Assignment\\OOPS-Assignment\\Library\\Library.csproj",
       "packagesPath": "C:\\Users\\sudarsan.kannan\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\sudarsan.kannan\\Desktop\\Library\\obj\\",
+      "outputPath": "C:\\Users\\sudarsan.kannan\\Desktop\\OOPs_Assignment\\OOPS-Assignment\\Library\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "C:\\Users\\sudarsan.kannan\\AppData\\Roaming\\NuGet\\NuGet.Config"
@@ -64,7 +64,7 @@
             "privateAssets": "all"
           }
         },
-        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.412/PortableRuntimeIdentifierGraph.json"
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.413/PortableRuntimeIdentifierGraph.json"
       }
     }
   }

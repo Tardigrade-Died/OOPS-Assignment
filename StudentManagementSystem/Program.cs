@@ -50,7 +50,7 @@ public class Program
                         if (!isValidLevel)
                         {
                             Console.WriteLine("Invalid level. Please enter Excellent, Average, or Improving.");
-                            break;  // use break to return to menu, not exit program
+                            break;  
                         }
 
                         Console.Write("Enter the Street: ");

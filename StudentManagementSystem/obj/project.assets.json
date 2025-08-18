@@ -13,11 +13,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\sudarsan.kannan\\desktop\\StudentManagementSystem\\StudentManagementSystem.csproj",
+      "projectUniqueName": "C:\\Users\\sudarsan.kannan\\Desktop\\OOPs_Assignment\\OOPS-Assignment\\StudentManagementSystem\\StudentManagementSystem.csproj",
       "projectName": "StudentManagementSystem",
-      "projectPath": "C:\\Users\\sudarsan.kannan\\desktop\\StudentManagementSystem\\StudentManagementSystem.csproj",
+      "projectPath": "C:\\Users\\sudarsan.kannan\\Desktop\\OOPs_Assignment\\OOPS-Assignment\\StudentManagementSystem\\StudentManagementSystem.csproj",
       "packagesPath": "C:\\Users\\sudarsan.kannan\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\sudarsan.kannan\\desktop\\StudentManagementSystem\\obj\\",
+      "outputPath": "C:\\Users\\sudarsan.kannan\\Desktop\\OOPs_Assignment\\OOPS-Assignment\\StudentManagementSystem\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "C:\\Users\\sudarsan.kannan\\AppData\\Roaming\\NuGet\\NuGet.Config"
@@ -64,7 +64,7 @@
             "privateAssets": "all"
           }
         },
-        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.412/PortableRuntimeIdentifierGraph.json"
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.413/PortableRuntimeIdentifierGraph.json"
       }
     }
   }
